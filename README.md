@@ -1,8 +1,6 @@
 # SAGE-JOVIAL-Assembly
 Documentation and sample code for the Semi-Automatic Ground Environment (SAGE) system, including JOVIAL and assembly language examples, historical context, and legacy impact on defense computing.
 
-Here’s a starter set of code you can drop into your repository. I’ve included minimal but meaningful examples in JOVIAL and assembly, plus a tiny simulator in C to show execution flow. Use these filenames directly.
-
 ---
 
 ### examples/jovial_sample.jov
@@ -215,5 +213,3 @@ These examples are educational and illustrative, not exact reproductions of SAGE
 ```
 
 ---
-
-If you want, I can tailor the assembly syntax to match a specific target (e.g., x86, ARM, or a more realistic IBM-style assembly) and add a Makefile to build and run the C simulator with one command.
